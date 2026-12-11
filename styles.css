@@ -161,3 +161,30 @@ footer a:hover {
     text-decoration: underline;
 }
 
+table {
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 750px;
+    }
+    th, td {
+      border: 1px solid #d0d7de;
+      padding: 12px 15px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #2e7d32;
+      color: #ffffff;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f6f8fa;
+    }
+    .price {
+      font-weight: bold;
+      white-space: nowrap;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
